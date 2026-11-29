@@ -6,7 +6,7 @@ An interactive, browser-based incident response exercise. You play the on-shift 
 
 Open `index.html` in any modern browser. No install, no server, no dependencies.
 
-file:///C:/Users/Jude/Downloads/Incident%20Response%20Simulation.html
+Or play it online: **[Incident Response Simulation](https://tabiuq.github.io/Incident-response-simulation/)** (served by GitHub Pages from `index.html` on `main`).
 
 ## What it covers
 
