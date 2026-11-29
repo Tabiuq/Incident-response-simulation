@@ -6,6 +6,8 @@ An interactive, browser-based incident response exercise. You play the on-shift 
 
 Open `index.html` in any modern browser. No install, no server, no dependencies.
 
+file:///C:/Users/Jude/Downloads/Incident%20Response%20Simulation.html
+
 ## What it covers
 
 The scenario follows the **NIST SP 800-61** incident handling lifecycle across 12 decisions:
